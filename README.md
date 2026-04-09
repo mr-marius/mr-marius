@@ -67,11 +67,6 @@
             <li>✍️ <a href="https://github.com/mr-marius/project-prompt-engineer-DIO" target="_blank"><strong>Engenharia de Prompt</strong></a> – Repositório focado em técnicas avançadas de IA generativa.</li>
         </ul>
         <hr>
-        <h2>📊 Estatísticas do GitHub</h2>
-        <div align="center">
-            <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mr-marius&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-            <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-marius&layout=compact&langs_count=7&theme=tokyonight"/>
-        </div>
         <h2>🎓 Formação & Certificações</h2>
         <ul>
             <li>🎓 <strong>Bacharelado em Ciência e Tecnologia</strong> – UFERSA (2024 - atual)</li>
