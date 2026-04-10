@@ -1,6 +1,4 @@
-
-<h1>👋 Olá, eu sou o Mário Anderson</h1>
-
+<h1>Olá! Sou Mário Anderson! 👨🏾‍💻</h1>
 <div align="center">
     <a href="https://github.com/mr-marius">
     <div style="display: inline_block"><br>
@@ -22,7 +20,7 @@
     </div>
     <br/>
     <div style="margin-top: 20px;"> 
-        <a href="mailto:marioanderson343@gmail.com"><img src="https://img.shields.io/badge/-Gmail-0000CD?style=for-the-badge&logo=gmail&logoColor=white"></a>
+        <a href="mailto:mari02anderson02alves52@gmail.com"><img src="https://img.shields.io/badge/-Gmail-0000CD?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
         <a href="https://www.linkedin.com/in/m%C3%A1rio-anderson-a7b484218/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0000CD?style=for-the-badge&logo=linkedin&logoColor=white"></a> 
         <a href="https://github.com/mr-marius" target="_blank"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
     </div>
@@ -33,14 +31,14 @@
         </h4>
     </div>
     <div align="left">
-        <p>Sou desenvolvedor full-stack apaixonado por tecnologia, com experiência sólida em        <strong>front-end (HTML, CSS, JavaScript, Angular)</strong> e <strong>back-end (Python, TypeScript)</strong>. Tenho forte atuação em <strong>Linux (Parrot OS)</strong>, Segurança da Informação, Machine Learning e Engenharia de Prompt. Atualmente cursando Bacharelado em Ciência e Tecnologia na <strong>UFERSA</strong>.
+        <p>Sou desenvolvedor full-stack apaixonado por tecnologia, construí meu conhencimento na área de forma autodidata, por meio bootcamps, formações e livros, onde desenvolvi uma experiência sólida em<strong>front-end (HTML, CSS, JavaScript, Angular)</strong> e <strong>back-end (Python, TypeScript)</strong>. Tenho forte atuação em <strong>Linux (Parrot OS)</strong>, Segurança da Informação, Machine Learning e Engenharia de Prompt. Atualmente cursando Bacharelado em <strong><a href"https://cet.ufersa.edu.br/apresentacao/" target="_blank">Ciência e Tecnologia</a></strong> na <strong><a href="https://ufersa.edu.br/" target="_blank">UFERSA</a></strong>.
         </p>
         <h2>🚀 Tecnologias & Ferramentas</h2>
         <ul>
             <li><strong>Linguagens:</strong> Python, JavaScript, TypeScript, HTML, CSS, C/C++, Java</li>
             <li><strong>Frameworks/Bibliotecas:</strong> Angular, Bootstrap, Tailwind CSS, Pandas, Matplotlib, Seaborn</li>
-            <li><strong>Cibersegurança:</strong> Parrot OS, Pentest Educativo, Criptografia, Malware Analysis</li>
-            <li><strong>DevOps & Ferramentas:</strong> Linux, Git/GitHub, VS Code, Google Colab, Pydroid 3</li>
+            <li><strong>Cibersegurança:</strong> Parrot OS, Kali Linux, Pentest, Red Team, Blue Team, Criptografia, Malware Analysis</li>
+            <li><strong>DevOps & Ferramentas:</strong> Linux, Git/GitHub, VS Code, PyCharm, Google Colab, Jupyter Notebook, Spyder, MATLAB</li>
         </ul>
         <hr>
         <h2>📂 Meus Projetos</h2>
@@ -64,14 +62,17 @@
         </ul>
         <h3>🤖 Inteligência Artificial & Inovação</h3>
         <ul>
-            <li>✍️ <a href="https://github.com/mr-marius/project-prompt-engineer-DIO" target="_blank"><strong>Engenharia de Prompt</strong></a> – Repositório focado em técnicas avançadas de IA generativa.</li>
+            <li>✍️ <a href="https://github.com/mr-marius/project-prompt-engineer-DIO" target="_blank"><strong>Engenharia de Prompt</strong></a> – Repositório focado em técnicas avançadas de IA generativa e engenharia de prompt.</li>
+            <li>💰 <a href="https://github.com/mr-marius/appFinancasVibecodingDio" target="_blank"><strong>Engenharia de Prompt e Vibe Coding</strong></a> – APP de finanças pessoais utilizando engenharia de prompt e vibe coding.</li>
+            <li>📃 <a href="https://github.com/mr-marius/promptMentorCarreiraDio" target="_blank"><strong>Engenharia de Prompt</strong></a> – Mentor de carreira tech.</li>
         </ul>
         <hr>
-        <h2>🎓 Formação & Certificações</h2>
+        <h2>🎓 Formação</h2>
         <ul>
-            <li>🎓 <strong>Bacharelado em Ciência e Tecnologia</strong> – UFERSA (2024 - atual)</li>
+            <li>🎓 <strong>Bacharelado em <a href"https://cet.ufersa.edu.br/apresentacao/" target="_blank">Ciência e Tecnologia</a> </strong> – <a href="https://ufersa.edu.br/" target="_blank">UFERSA</a> (2024 - atual)</li>
         </ul>
-            <h2>🛡️ Cibersegurança & Ethical Hacking</h2>
+        <h2>📜 Certificações</h2>
+        <h3>🛡️ Cibersegurança & Ethical Hacking</h3>
         <ul>
             <li>🐧 <a href="https://hermes.dio.me/certificates/AEB256A2.pdf" target="_blank"><strong>Bootcamp Linux Experience (42h)</strong></a> – Administração de sistemas, gerenciamento de usuários e automação de tarefas via Shell Script.</li>
             <br>
@@ -79,24 +80,24 @@
             <br>
             <li>🐍 <a href="https://hermes.dio.me/certificates/WUYZDTO4.pdf" target="_blank"><strong>Formação Python Fundamentals (26h)</strong></a> – Base sólida em lógica de programação e scripts de automação voltados para segurança.</li>
             <br>
-            <li>🕵️‍♂️ <a href="https://hermes.dio.me/certificates/KUKZJXHX.pdf" target="_blank"><strong>Formação Cybersecurity Specialist (22h)</strong></a> – Estudo de protocolos de rede, criptografia e técnicas de defesa cibernética.</li>
+            <li>🕵🏾‍♂️ <a href="https://hermes.dio.me/certificates/KUKZJXHX.pdf" target="_blank"><strong>Formação Cybersecurity Specialist (22h)</strong></a> – Estudo de protocolos de rede, criptografia e técnicas de defesa cibernética.</li>
             <br>
             <li>🛍️ <a href="https://hermes.dio.me/certificates/AEB256A2.pdf" target="_blank"><strong>Bootcamp Riachuelo - Cibersegurança (40h)</strong></a> – Práticas de segurança aplicadas a ambientes corporativos e proteção de dados em escala.</li>
             <br>
             <li>🏦 <a href="https://hermes.dio.me/certificates/3NLNVDXK.pdf" target="_blank"><strong>Bootcamp Santander Cibersegurança #2 (28h)</strong></a> – Laboratórios práticos de pentesting, análise de riscos e mitigação de vulnerabilidades.</li>
             <br>
-            <li>🐙 <a href="https://hermes.dio.me/certificates/IP52B2VG.pdf" target="_blank"><strong>Formação GitHub Certification(10h)</strong></a> – Versionamento de código, segurança em repositórios e fluxos de trabalho colaborativos (CI/CD).
+            <li>🐙 <a href="https://hermes.dio.me/certificates/IP52B2VG.pdf" target="_blank"><strong>Formação GitHub Certification (10h)</strong></a> – Versionamento de código, segurança em repositórios e fluxos de trabalho colaborativos (CI/CD).
             </li>
         </ul>
-        <h2>🌐 Desenvolvimento Web</h2>
+        <h3>🌐 Desenvolvimento Web</h3>
         <ul>
-            <li>🌐 <a href="https://hermes.dio.me/certificates/1MB16WPV.pdf" target="_blank"><strong>Formação HTML Web Developer(21h)</strong></a> – Estruturação de páginas web modernas com foco em semântica, acessibilidade e SEO.
+            <li>🌐 <a href="https://hermes.dio.me/certificates/1MB16WPV.pdf" target="_blank"><strong>Formação HTML Web Developer (21h)</strong></a> – Estruturação de páginas web modernas com foco em semântica, acessibilidade e SEO.
             </li>
             <br>
-            <li>🅰️ <a href="https://hermes.dio.me/certificates/9RVN1IKI.pdf" target="_blank"><strong>Bootcamp Potência Tech Angular Developer - Powered by Ifood (75H)</strong></a> – Desenvolvimento de aplicações Single Page (SPA) robustas utilizando Angular e TypeScript.
+            <li>🅰️ <a href="https://hermes.dio.me/certificates/9RVN1IKI.pdf" target="_blank"><strong>Bootcamp Potência Tech Angular Developer - Powered by Ifood (75h)</strong></a> – Desenvolvimento de aplicações Single Page (SPA) robustas utilizando Angular e TypeScript.
             </li>
         </ul>
-        <h2>🤖 Inteligência Artificial & Inovação</h2>
+        <h3>🤖 Inteligência Artificial & Inovação</h3>
         <ul>
             <li>🧠 
                 <a href="https://hermes.dio.me/certificates/BYEA6JXU.pdf" target="_blank"><strong>Formação Fundamentos de Inteligência Artificial (10h)</strong></a> – Introdução aos conceitos de Machine Learning, Deep Learning e redes neurais.
