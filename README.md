@@ -21,7 +21,7 @@
     <br/>
     <div style="margin-top: 20px;"> 
         <a href="mailto:mari02anderson02alves52@gmail.com"><img src="https://img.shields.io/badge/-Gmail-0000CD?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-        <a href="https://www.linkedin.com/in/m%C3%A1rio-anderson-a7b484218/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0000CD?style=for-the-badge&logo=linkedin&logoColor=white"></a> 
+        <a href="https://www.linkedin.com/in/mr-marius/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0000CD?style=for-the-badge&logo=linkedin&logoColor=white"></a> 
         <a href="https://github.com/mr-marius" target="_blank"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
     </div>
     <br>
