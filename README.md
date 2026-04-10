@@ -31,7 +31,7 @@
         </h4>
     </div>
     <div align="left">
-        <p>Sou desenvolvedor full-stack apaixonado por tecnologia, construí meu conhencimento na área de forma autodidata, por meio bootcamps, formações e livros, onde desenvolvi uma experiência sólida em<strong>front-end (HTML, CSS, JavaScript, Angular)</strong> e <strong>back-end (Python, TypeScript)</strong>. Tenho forte atuação em <strong>Linux (Parrot OS)</strong>, Segurança da Informação, Machine Learning e Engenharia de Prompt. Atualmente cursando Bacharelado em <strong><a href"https://cet.ufersa.edu.br/apresentacao/" target="_blank">Ciência e Tecnologia</a></strong> na <strong><a href="https://ufersa.edu.br/" target="_blank">UFERSA</a></strong>.
+        <p>Sou desenvolvedor full-stack apaixonado por tecnologia, construí meu conhencimento na área de forma autodidata, por meio bootcamps, formações e livros, onde desenvolvi uma experiência sólida em<strong>front-end (HTML, CSS, JavaScript, Angular)</strong> e <strong>back-end (Python, TypeScript)</strong>. Tenho forte atuação em <strong>Linux (Parrot OS)</strong>, Segurança da Informação, Machine Learning e Engenharia de Prompt. Atualmente cursando Bacharelado em <strong>Ciência e Tecnologia </strong> na <strong><a href="https://ufersa.edu.br/">UFERSA</a></strong>.
         </p>
         <h2>🚀 Tecnologias & Ferramentas</h2>
         <ul>
@@ -44,78 +44,75 @@
         <h2>📂 Meus Projetos</h2>
         <h3>🛡️ Cibersegurança & Ethical Hacking</h3>
         <ul>
-            <li>🦠 <a href="https://github.com/mr-marius/malwareDio" target="_blank"><strong>Malware</strong></a> – Simulação de Keylogger e Ransomware para fins educativos.</li>
-            <li>🔒 <a href="https://github.com/mr-marius/ransomwareDIO" target="_blank"><strong>Ransomware</strong></a> – Demonstração prática de criptografia de arquivos.</li>
-            <li>🔐 <a href="https://github.com/mr-marius/phishingDio" target="_blank"><strong>Phishing com Python</strong></a> – Projeto didático sobre ataques de engenharia social.</li>
-            <li>⚙️ <a href="https://github.com/mr-marius/geradorWordlist" target="_blank"><strong>Gerador de Wordlist</strong></a> – Ferramenta para geração de listas customizadas para testes de força bruta.</li>
+            <li>🦠 <a href="https://github.com/mr-marius/malwareDio"><strong>Malware</strong></a> – Simulação de Keylogger e Ransomware para fins educativos.</li>
+            <li>🔒 <a href="https://github.com/mr-marius/ransomwareDIO"><strong>Ransomware</strong></a> – Demonstração prática de criptografia de arquivos.</li>
+            <li>🔐 <a href="https://github.com/mr-marius/phishingDio"><strong>Phishing com Python</strong></a> – Projeto didático sobre ataques de engenharia social.</li>
+            <li>⚙️ <a href="https://github.com/mr-marius/geradorWordlist"><strong>Gerador de Wordlist</strong></a> – Ferramenta para geração de listas customizadas para testes de força bruta.</li>
         </ul>
         <h3>📊 Ciência de Dados & Aplicações Científicas</h3>
         <ul>
-            <li>📈 <a href="https://github.com/mr-marius/pythonChartsLab" target="_blank"><strong>Python Charts Lab</strong></a> – Laboratório de visualização de dados e análise estatística.</li>
-            <li>🧠 <a href="https://github.com/mr-marius/Machine-Learning-DIO" target="_blank"><strong>Machine Learning Studies</strong></a> – Experimentos com algoritmos e modelos preditivos.</li>
+            <li>📈 <a href="https://github.com/mr-marius/pythonChartsLab"><strong>Python Charts Lab</strong></a> – Laboratório de visualização de dados e análise estatística.</li>
+            <li>🧠 <a href="https://github.com/mr-marius/Machine-Learning-DIO"><strong>Machine Learning Studies</strong></a> – Experimentos com algoritmos e modelos preditivos.</li>
         </ul>
         <h3>🌐 Desenvolvimento Web</h3>
         <ul>
-            <li>🖼️ <a href="https://mr-marius.github.io/angularBlog-DIO/" target="_blank"><strong>Blog Angular</strong></a> – Blog dinâmico desenvolvido em Angular com sistema de rotas.</li>
-            <li>🍽️ <a href="https://mr-marius.github.io/cardapioRestaurante/" target="_blank"><strong>Cardápio Digital</strong></a> – SPA (Single Page Application) simulando um sistema de restaurante.</li>
-            <li>🎮 <a href="https://mr-marius.github.io/pokedex/" target="_blank"><strong>Pokedex</strong></a> – Consumo de PokeAPI para listagem e detalhes de Pokémons.</li>
+            <li>🖼️ <a href="https://mr-marius.github.io/angularBlog-DIO/"><strong>Blog Angular</strong></a> – Blog dinâmico desenvolvido em Angular com sistema de rotas.</li>
+            <li>🍽️ <a href="https://mr-marius.github.io/cardapioRestaurante/"><strong>Cardápio Digital</strong></a> – SPA (Single Page Application) simulando um sistema de restaurante.</li>
+            <li>🎮 <a href="https://mr-marius.github.io/pokedex/"><strong>Pokedex</strong></a> – Consumo de PokeAPI para listagem e detalhes de Pokémons.</li>
         </ul>
         <h3>🤖 Inteligência Artificial & Inovação</h3>
         <ul>
-            <li>✍️ <a href="https://github.com/mr-marius/project-prompt-engineer-DIO" target="_blank"><strong>Engenharia de Prompt</strong></a> – Repositório focado em técnicas avançadas de IA generativa e engenharia de prompt.</li>
-            <li>💰 <a href="https://github.com/mr-marius/appFinancasVibecodingDio" target="_blank"><strong>Engenharia de Prompt e Vibe Coding</strong></a> – APP de finanças pessoais utilizando engenharia de prompt e vibe coding.</li>
-            <li>📃 <a href="https://github.com/mr-marius/promptMentorCarreiraDio" target="_blank"><strong>Engenharia de Prompt</strong></a> – Mentor de carreira tech.</li>
+            <li>✍️ <a href="https://github.com/mr-marius/project-prompt-engineer-DIO"><strong>Engenharia de Prompt</strong></a> – Repositório focado em técnicas avançadas de IA generativa e engenharia de prompt.</li>
+            <li>💰 <a href="https://github.com/mr-marius/appFinancasVibecodingDio"><strong>Engenharia de Prompt e Vibe Coding</strong></a> – APP de finanças pessoais utilizando engenharia de prompt e vibe coding.</li>
+            <li>📃 <a href="https://github.com/mr-marius/promptMentorCarreiraDio"><strong>Engenharia de Prompt</strong></a> – Mentor de carreira tech.</li>
         </ul>
         <hr>
         <h2>🎓 Formação</h2>
         <ul>
-            <li>🎓 <strong>Bacharelado em <a href"https://cet.ufersa.edu.br/apresentacao/" target="_blank">Ciência e Tecnologia</a> </strong> – <a href="https://ufersa.edu.br/" target="_blank">UFERSA</a> (2024 - atual)</li>
+            <li>🎓 <strong>Bacharelado em <a href="https://cet.ufersa.edu.br/apresentacao/" >Ciência e Tecnologia</a> </strong> – <a href="https://ufersa.edu.br/">UFERSA</a> (2024 - atual)</li>
         </ul>
         <h2>📜 Certificações</h2>
         <h3>🛡️ Cibersegurança & Ethical Hacking</h3>
         <ul>
-            <li>🐧 <a href="https://hermes.dio.me/certificates/AEB256A2.pdf" target="_blank"><strong>Bootcamp Linux Experience (42h)</strong></a> – Administração de sistemas, gerenciamento de usuários e automação de tarefas via Shell Script.</li>
+            <li>🐧 <a href="https://hermes.dio.me/certificates/AEB256A2.pdf"> <strong>Bootcamp Linux Experience (42h)</strong></a> – Administração de sistemas, gerenciamento de usuários e automação de tarefas via Shell Script.</li>
             <br>
-            <li>⚙️ <a href="https://hermes.dio.me/certificates/LPUD9VCM.pdf" target="_blank"><strong>Formação Linux Fundamentals (23h)</strong></a> – Domínio da linha de comando, permissões de arquivos e estrutura do kernel para segurança.</li>
+            <li>⚙️ <a href="https://hermes.dio.me/certificates/LPUD9VCM.pdf"><strong>Formação Linux Fundamentals (23h)</strong></a> – Domínio da linha de comando, permissões de arquivos e estrutura do kernel para segurança.</li>
             <br>
-            <li>🐍 <a href="https://hermes.dio.me/certificates/WUYZDTO4.pdf" target="_blank"><strong>Formação Python Fundamentals (26h)</strong></a> – Base sólida em lógica de programação e scripts de automação voltados para segurança.</li>
+            <li>🐍 <a href="https://hermes.dio.me/certificates/WUYZDTO4.pdf"><strong>Formação Python Fundamentals (26h)</strong></a> – Base sólida em lógica de programação e scripts de automação voltados para segurança.</li>
             <br>
-            <li>🕵🏾‍♂️ <a href="https://hermes.dio.me/certificates/KUKZJXHX.pdf" target="_blank"><strong>Formação Cybersecurity Specialist (22h)</strong></a> – Estudo de protocolos de rede, criptografia e técnicas de defesa cibernética.</li>
+            <li>🕵🏾‍♂️ <a href="https://hermes.dio.me/certificates/KUKZJXHX.pdf"><strong>Formação Cybersecurity Specialist (22h)</strong></a> – Estudo de protocolos de rede, criptografia e técnicas de defesa cibernética.</li>
             <br>
-            <li>🛍️ <a href="https://hermes.dio.me/certificates/AEB256A2.pdf" target="_blank"><strong>Bootcamp Riachuelo - Cibersegurança (40h)</strong></a> – Práticas de segurança aplicadas a ambientes corporativos e proteção de dados em escala.</li>
+            <li>🛍️ <a href="https://hermes.dio.me/certificates/AEB256A2.pdf"><strong>Bootcamp Riachuelo - Cibersegurança (40h)</strong></a> – Práticas de segurança aplicadas a ambientes corporativos e proteção de dados em escala.</li>
             <br>
-            <li>🏦 <a href="https://hermes.dio.me/certificates/3NLNVDXK.pdf" target="_blank"><strong>Bootcamp Santander Cibersegurança #2 (28h)</strong></a> – Laboratórios práticos de pentesting, análise de riscos e mitigação de vulnerabilidades.</li>
+            <li>🏦 <a href="https://hermes.dio.me/certificates/3NLNVDXK.pdf"><strong>Bootcamp Santander Cibersegurança #2 (28h)</strong></a> – Laboratórios práticos de pentesting, análise de riscos e mitigação de vulnerabilidades.</li>
             <br>
-            <li>🐙 <a href="https://hermes.dio.me/certificates/IP52B2VG.pdf" target="_blank"><strong>Formação GitHub Certification (10h)</strong></a> – Versionamento de código, segurança em repositórios e fluxos de trabalho colaborativos (CI/CD).
+            <li>🐙 <a href="https://hermes.dio.me/certificates/IP52B2VG.pdf"><strong>Formação GitHub Certification (10h)</strong></a> – Versionamento de código, segurança em repositórios e fluxos de trabalho colaborativos (CI/CD).
             </li>
         </ul>
         <h3>🌐 Desenvolvimento Web</h3>
         <ul>
-            <li>🌐 <a href="https://hermes.dio.me/certificates/1MB16WPV.pdf" target="_blank"><strong>Formação HTML Web Developer (21h)</strong></a> – Estruturação de páginas web modernas com foco em semântica, acessibilidade e SEO.
+            <li>🌐 <a href="https://hermes.dio.me/certificates/1MB16WPV.pdf"><strong>Formação HTML Web Developer (21h)</strong></a> – Estruturação de páginas web modernas com foco em semântica, acessibilidade e SEO.
             </li>
             <br>
-            <li>🅰️ <a href="https://hermes.dio.me/certificates/9RVN1IKI.pdf" target="_blank"><strong>Bootcamp Potência Tech Angular Developer - Powered by Ifood (75h)</strong></a> – Desenvolvimento de aplicações Single Page (SPA) robustas utilizando Angular e TypeScript.
+            <li>🅰️ <a href="https://hermes.dio.me/certificates/9RVN1IKI.pdf"><strong>Bootcamp Potência Tech Angular Developer - Powered by Ifood (75h)</strong></a> – Desenvolvimento de aplicações Single Page (SPA) robustas utilizando Angular e TypeScript.
             </li>
         </ul>
         <h3>🤖 Inteligência Artificial & Inovação</h3>
         <ul>
             <li>🧠 
-                <a href="https://hermes.dio.me/certificates/BYEA6JXU.pdf" target="_blank"><strong>Formação Fundamentos de Inteligência Artificial (10h)</strong></a> – Introdução aos conceitos de Machine Learning, Deep Learning e redes neurais.
+                <a href="https://hermes.dio.me/certificates/BYEA6JXU.pdf"><strong>Formação Fundamentos de Inteligência Artificial (10h)</strong></a> – Introdução aos conceitos de Machine Learning, Deep Learning e redes neurais.
             </li>
             <br>
             <li>📈 
-                <a href="https://hermes.dio.me/certificates/WW9A2BK7.pdf" target="_blank"><strong>Bootcamp CAIXA - Inteligência Artificial na Prática (28h)</strong></a> – Aplicação de modelos preditivos e IA para otimização de processos de negócio.
+                <a href="https://hermes.dio.me/certificates/WW9A2BK7.pdf"><strong>Bootcamp CAIXA - Inteligência Artificial na Prática (28h)</strong></a> – Aplicação de modelos preditivos e IA para otimização de processos de negócio.
             </li>
             <br>
             <li>☁️ 
-                <a href="https://hermes.dio.me/certificates/KG4N6V2C.pdf" target="_blank"><strong>Nexa - Engenharia de Prompts na AWS com Claude (10h)</strong></a> – Técnicas avançadas de prompt para o modelo Claude da Anthropic utilizando Amazon Bedrock.
+                <a href="https://hermes.dio.me/certificates/KG4N6V2C.pdf"><strong>Nexa - Engenharia de Prompts na AWS com Claude (10h)</strong></a> – Técnicas avançadas de prompt para o modelo Claude da Anthropic utilizando Amazon Bedrock.
             </li>
             <br>
             <li>💡 
-                <a href="https://hermes.dio.me/certificates/HLD91JEU.pdf" target="_blank"><strong>Microsoft 50 Anos - Prompts Inteligentes (15h)</strong></a> – Uso estratégico de IA Generativa e Copilot para aumento de produtividade técnica.
+                <a href="https://hermes.dio.me/certificates/HLD91JEU.pdf"><strong>Microsoft 50 Anos - Prompts Inteligentes (15h)</strong></a> – Uso estratégico de IA Generativa e Copilot para aumento de produtividade técnica.
         </ul>
     </div>
 </div>
-
-
-
